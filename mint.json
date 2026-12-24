@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.21.2",
+ "version": "0.22.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -306,10 +306,10 @@
    "client": true
   },
   {
-   "path": "mods/factorymarket-0.21.2.jar",
-   "url": "mods/factorymarket-0.21.2.jar",
-   "sha512": "46ddce4251a945b35ebdba10660d57e86d002913ce3fac557ea4741600e265538d674d1eb3149b221fbbdddce9bf02a090966e9754a1bd4b668217a5d735fd57",
-   "size": 810691,
+   "path": "mods/factorymarket-0.22.0.jar",
+   "url": "mods/factorymarket-0.22.0.jar",
+   "sha512": "d6c78873ceda5db41aeb2a6710665d8088ada4d9dbf3d91e02775342e16d7a4a76ccbdbcb2195867f1d62149f9e568fd7a990aee123cb6e0bbeb10540bc2235c",
+   "size": 994053,
    "id": "factorymarket"
   },
   {
