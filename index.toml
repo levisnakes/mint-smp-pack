@@ -216,12 +216,22 @@ hash = "8527e2e78ae24c0dfe1d5005dec0159fd4401765084befe62ec178d06ddd592e"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.23.0.jar"
-hash = "ad9effe24fde943dd4cf3b0650e3ef5080d19cc83389525f91fd2df84d458b4a"
+file = "mods/create-enchantment-industry-2-4-2.pw.toml"
+hash = "46fffbe999c58ccd6e9a5539bc7eb4ef5f91ff0747e95cf7133529d998719e95"
+metafile = true
 
 [[files]]
-file = "mods/minthub-0.2.2.jar"
-hash = "68c9e26f6831f697d3b3859ed01b0144b9b641bc37e978f6143fb02a365933b5"
+file = "mods/createpropulsion-2-1.pw.toml"
+hash = "a4663fd489827e24e4b7a1b6c481fcab74e4e36705aa40ffab0f606f79577937"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.24.0.jar"
+hash = "29a6b07930511b99b80e962f5064a2af7aead1703bac94c8cb93114cd35bb204"
+
+[[files]]
+file = "mods/minthub-0.3.0.jar"
+hash = "17aa0ea62ed14c8c42af62e39df0751d588497f3b2483bf6c4ae5593b8f02c2b"
 
 [[files]]
 file = "config/computercraft-server.toml"

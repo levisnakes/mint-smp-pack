@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.23.0",
+ "version": "0.24.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -321,17 +321,31 @@
    "client": true
   },
   {
-   "path": "mods/factorymarket-0.23.0.jar",
-   "url": "mods/factorymarket-0.23.0.jar",
-   "sha512": "206e856ce42e76a804155ceaf9033d22d19f424b63e2801c46f2e5568d677b6a7dec85e35728fd7d1bfde9c8fdb6b36894e0df93922187701aae3396f94c7176",
-   "size": 1000377,
+   "path": "mods/create-enchantment-industry-2.4.2.jar",
+   "url": "https://cdn.modrinth.com/data/JWGBpFUP/versions/qUpvzZ83/create-enchantment-industry-2.4.2.jar",
+   "sha512": "16bd3dcd82159d6793bd9cc24dcb911b90e838c67f781581afea8c6af21f53106ac54de7f2dffe1a8576cf8908e68658538a1c76d3c44691109a24bc60460436",
+   "size": 1283517,
+   "id": "create_enchantment_industry"
+  },
+  {
+   "path": "mods/createpropulsion-2.1.jar",
+   "url": "https://cdn.modrinth.com/data/ApkoHNO9/versions/wejNGLcX/createpropulsion-2.1.jar",
+   "sha512": "a5f71c53f3e030084f9e6362ce325524bc5c78e7e8fe8a66783fb4ead9a641f7f14d5b9ef88b70e2ba12b4974e48e0f0cbcfa09df04b717d7162184531e4ed2c",
+   "size": 2185379,
+   "id": "createpropulsion"
+  },
+  {
+   "path": "mods/factorymarket-0.24.0.jar",
+   "url": "mods/factorymarket-0.24.0.jar",
+   "sha512": "7247c7cefaf38edcb7d207c8ece34a00b64b05b85d94c515c0ce1399b4393d039f38090496ebebcbc8cc242ea54aa7a1dea7ed1c49a1af8b2ad392f6d688eea5",
+   "size": 1020927,
    "id": "factorymarket"
   },
   {
-   "path": "mods/minthub-0.2.2.jar",
-   "url": "mods/minthub-0.2.2.jar",
-   "sha512": "33cbde4a4893a7f4447b9b33b7513b10af8b51ee99ab911619606b7c131560aaaa77ab77ca193fe6d9bf28aaf6228d41d5b8a7df27275c83c2fc92a2ec119a3a",
-   "size": 352919,
+   "path": "mods/minthub-0.3.0.jar",
+   "url": "mods/minthub-0.3.0.jar",
+   "sha512": "0534a3fd2d4f526e205754e259cb3a686b3781b82bf1fb3ead4c657705796f69b3ff95b944bc965d47a3029913c727e93adac830375dc4aaee14026ce4ef4f83",
+   "size": 370359,
    "id": "minthub"
   },
   {
