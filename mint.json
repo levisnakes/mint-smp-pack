@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.24.0",
+ "version": "0.24.1",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -335,10 +335,10 @@
    "id": "createpropulsion"
   },
   {
-   "path": "mods/factorymarket-0.24.0.jar",
-   "url": "mods/factorymarket-0.24.0.jar",
-   "sha512": "7247c7cefaf38edcb7d207c8ece34a00b64b05b85d94c515c0ce1399b4393d039f38090496ebebcbc8cc242ea54aa7a1dea7ed1c49a1af8b2ad392f6d688eea5",
-   "size": 1020927,
+   "path": "mods/factorymarket-0.24.1.jar",
+   "url": "mods/factorymarket-0.24.1.jar",
+   "sha512": "37a342a1f3e218dc412d6a32bb7e5f95261a3173be7733e1638370a40120155cef991034ab6191717953375d8d39295fab09654471645df38307b9dfd652261f",
+   "size": 1021305,
    "id": "factorymarket"
   },
   {

@@ -1,12 +1,12 @@
 name = "Mint SMP"
 author = "Mint SMP"
-version = "0.24.0"
+version = "0.24.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "4ba255b5c9c93b740c666204c07c0335a07ca02ceafe4a4f4cf40c30f29b28e7"
+hash = "d0a5ed80595c47ac87700f76e18803109598bc55d0d7b46f3531fac7b727d55a"
 
 [versions]
 minecraft = "1.21.1"
