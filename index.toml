@@ -206,8 +206,18 @@ hash = "214b0e89343a59dd0eff61e98f279148bebed5b8f8fe58e6b48fa0483bab2f41"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.22.1.jar"
-hash = "a61c421140587fdd55dfd9aa746e5d2426c0106e98e5f6e97423c6b63b7d475a"
+file = "mods/nochatreports-neoforge-1-21-1-v2-9-1.pw.toml"
+hash = "8e53ef8a75ea1ecfa7928d525988f12304fa11716ae022f54c0eb97459697bd4"
+metafile = true
+
+[[files]]
+file = "mods/nochatrestrictions-neoforge-mc1-21-11-v1-1-0.pw.toml"
+hash = "8527e2e78ae24c0dfe1d5005dec0159fd4401765084befe62ec178d06ddd592e"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.23.0.jar"
+hash = "ad9effe24fde943dd4cf3b0650e3ef5080d19cc83389525f91fd2df84d458b4a"
 
 [[files]]
 file = "mods/minthub-0.2.2.jar"

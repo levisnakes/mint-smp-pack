@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.22.1",
+ "version": "0.23.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -306,10 +306,25 @@
    "client": true
   },
   {
-   "path": "mods/factorymarket-0.22.1.jar",
-   "url": "mods/factorymarket-0.22.1.jar",
-   "sha512": "40f4c9bd8db5ffe08367f81721f7bfd2f83d0283a77df1bf5f7807a06a98cdf7cb7a69783713233bf434f6653abafb58b75253694e1f1232cf4bb4d3eafe0d5a",
-   "size": 996191,
+   "path": "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+   "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
+   "sha512": "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995b5d05554d435201f401ace1e86af50e6e26f6ce9d203a5896a1ece21",
+   "size": 306668,
+   "id": "nochatreports"
+  },
+  {
+   "path": "mods/NoChatRestrictions-NeoForge-MC1.21.11-v1.1.0.jar",
+   "url": "https://cdn.modrinth.com/data/z440MEwJ/versions/8rgi2fn1/NoChatRestrictions-NeoForge-MC1.21.11-v1.1.0.jar",
+   "sha512": "ac324936e887c04f838c42478767510c3d61e8213c52e0b656756f22d3944cb853beb3d26157733220d5512b6998b959496d1f70da8e7ebf82b1afb5b09590b0",
+   "size": 13094,
+   "id": "nochatrestrictions",
+   "client": true
+  },
+  {
+   "path": "mods/factorymarket-0.23.0.jar",
+   "url": "mods/factorymarket-0.23.0.jar",
+   "sha512": "206e856ce42e76a804155ceaf9033d22d19f424b63e2801c46f2e5568d677b6a7dec85e35728fd7d1bfde9c8fdb6b36894e0df93922187701aae3396f94c7176",
+   "size": 1000377,
    "id": "factorymarket"
   },
   {
