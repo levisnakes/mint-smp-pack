@@ -311,8 +311,13 @@ hash = "827b48062404e39c969224a40d4e4ee46125224773d7987ded1d63ad81cbaff3"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.26.1.jar"
-hash = "08729abe275243a9eeddb49fec1a247facfb3fc187c9fabc5dfd1be843fb3c9d"
+file = "mods/appleskin-neoforge-mc1-21-3-0-9.pw.toml"
+hash = "3f257567c60f43123af72c85cd954b44efd48b7444f632ded016a646ba3ebf3c"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.26.2.jar"
+hash = "b1e3dbc14392fe1770acb1826689c280a5bf13431901ab7f9c5f91261566f100"
 
 [[files]]
 file = "mods/minthub-0.5.0.jar"
