@@ -316,8 +316,38 @@ hash = "3f257567c60f43123af72c85cd954b44efd48b7444f632ded016a646ba3ebf3c"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.26.5.jar"
-hash = "12b9612aafe9cacccd790ab32003c474e549ac5986ad9562d6a3b5bd5611fbf9"
+file = "mods/farmersdelight-1-21-1-1-3-4.pw.toml"
+hash = "11c078f96aa80bbbafc345d6647b4714f6181e617fdcdc45db7d660b4e001ebd"
+metafile = true
+
+[[files]]
+file = "mods/sliceanddice-4-3-4-neoforge.pw.toml"
+hash = "8d195ecb9a4704754cdc5b364004ed33b9c67b6dacf1c99204413bf94413c078"
+metafile = true
+
+[[files]]
+file = "mods/create-central-kitchen-2-6-2b.pw.toml"
+hash = "b4abf19e62b3b4ec6d6b44316ad8963e20918ea0d0341fb1bb8a661ca7e7b40f"
+metafile = true
+
+[[files]]
+file = "mods/oceansdelight-neoforge-1-0-4-1-21-1.pw.toml"
+hash = "e5dd3919a70c4c1aa311936c3b0310b35c0de0a0d3c3b1631b059d1a1bc6315c"
+metafile = true
+
+[[files]]
+file = "mods/rusticdelight-neoforge-1-21-1-7-1.pw.toml"
+hash = "75bc828e7f925b860e1b40bdbf30cda5c00af096a0500d23b4cf1719676cabcc"
+metafile = true
+
+[[files]]
+file = "mods/kotlinforforge-5-13-0-all.pw.toml"
+hash = "f1e2c324337ea501898d3566531670c57086be62399b1a4c11cda8bea28adcaf"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.27.0.jar"
+hash = "e8c4ac6eb98c92c9aa86452550cae0c219d723b358092cb0d2161bb168a4e536"
 
 [[files]]
 file = "mods/minthub-0.5.0.jar"

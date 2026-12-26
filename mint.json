@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.26.5",
+ "version": "0.27.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -462,10 +462,52 @@
    "id": "appleskin"
   },
   {
-   "path": "mods/factorymarket-0.26.5.jar",
-   "url": "mods/factorymarket-0.26.5.jar",
-   "sha512": "a5364e350bde351af009bf9c463aff8cf293e346223368a89eef55c7210917983ae2f16fc2c17c96b66a19e8cd62f05f5c08ad2b41e6765794b6623bdabb5b62",
-   "size": 1196149,
+   "path": "mods/FarmersDelight-1.21.1-1.3.4.jar",
+   "url": "https://cdn.modrinth.com/data/R2OftAxM/versions/XTVZDOol/FarmersDelight-1.21.1-1.3.4.jar",
+   "sha512": "1f6f8796469f747cff36f477b4f589a3d69613882399f9ee7f86db36c7bca9aa4828731f43db15dc6c7f5a4c1bbe3d4092a232e8cef010b09cec0581848fda90",
+   "size": 3160490,
+   "id": "farmersdelight"
+  },
+  {
+   "path": "mods/sliceanddice-4.3.4-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/GmjmRQ0A/versions/D6mQaFRW/sliceanddice-4.3.4-neoforge.jar",
+   "sha512": "18fc9c70d2958ad6a0e7106ca2a5659d664fe9d5001a02afbd0c7d6980749764fcd90203abb2b9c6d7b1c8e564e421be04dfca1aeb25974371d7deeabf4b96a3",
+   "size": 1356389,
+   "id": "sliceanddice"
+  },
+  {
+   "path": "mods/create-central-kitchen-2.6.2b.jar",
+   "url": "https://cdn.modrinth.com/data/btq68HMO/versions/qZxkZR8W/create-central-kitchen-2.6.2b.jar",
+   "sha512": "d4d0a383b5288a7272392ae475d67bc947cd019bc627612bd01992f5ecd702bda078fe75302b83c9619eb26a754195e9ef5f2212cb200eef802bb7d49c255358",
+   "size": 511818,
+   "id": "create_central_kitchen"
+  },
+  {
+   "path": "mods/oceansdelight-neoforge-1.0.4-1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/DGiq4ZSW/versions/ja5Qg1xw/oceansdelight-neoforge-1.0.4-1.21.1.jar",
+   "sha512": "8079160938175f9d0c1b8f10587c40e3c6b54210511109331f0bb37a845aa90522f60c4e668688e8a0b4023e0464b80d44f50a6af39572fe519d48c9581a9f15",
+   "size": 117108,
+   "id": "oceansdelight"
+  },
+  {
+   "path": "mods/rusticdelight-neoforge-1.21-1.7.1.jar",
+   "url": "https://cdn.modrinth.com/data/foa4fGIH/versions/sAaG4pSA/rusticdelight-neoforge-1.21-1.7.1.jar",
+   "sha512": "1aa22e862f0775699782ee20aa5cf75ce528404711cf8587cb7a732c710aa76f4d14035d2cdd0ed92980eb5f9388765b7f17a5aa31bdeadb85382aad488a6d2a",
+   "size": 1031957,
+   "id": "rusticdelight"
+  },
+  {
+   "path": "mods/kotlinforforge-5.13.0-all.jar",
+   "url": "https://cdn.modrinth.com/data/ordsPcFz/versions/9ZlVvei8/kotlinforforge-5.13.0-all.jar",
+   "sha512": "64a26f73e3299ad09b350d3421e3f97a5ccd158d1936fb50fc57f3c88bf6fd33814568bf43a0886f79ada4be65d65d232d9e20a901833150ec5b89a01c46d459",
+   "size": 7364729,
+   "id": ""
+  },
+  {
+   "path": "mods/factorymarket-0.27.0.jar",
+   "url": "mods/factorymarket-0.27.0.jar",
+   "sha512": "bd7ac090e3e93e9855f3979e49df714bb09406840452318f144f0ce4060ee20575252766c5ac26cd30edfe1536195d71d952b7969c3c4bcab24dd01ec4570c24",
+   "size": 1237789,
    "id": "factorymarket"
   },
   {
