@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.25.1",
+ "version": "0.25.2",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -273,10 +273,10 @@
    "client": true
   },
   {
-   "path": "mods/forgified-fabric-api-0.116.14+2.3.0+1.21.1.jar",
-   "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/dAxle9F7/forgified-fabric-api-0.116.14%2B2.3.0%2B1.21.1.jar",
-   "sha512": "9dbb0018e68b4efd65abf57f5fc41bb5d3b812e4a3cb75164937cb28ab541225b939fdeac0477ec2a7a75507791f3c9fc5592229279c68a9db04854a36ab5d72",
-   "size": 5592346,
+   "path": "mods/forgified-fabric-api-0.116.15+2.3.6+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/Aqlf1Shp/versions/C4eskNuR/forgified-fabric-api-0.116.15%2B2.3.6%2B1.21.1.jar",
+   "sha512": "470ae4e8569484e6942a2f7e09a37ae58a58e0ad44f49f0d483db88024db19d41bfac3c68221c38623829871ade9d89bc5aa31cf0e682e798b2f9029b808011d",
+   "size": 5612888,
    "id": "fabric_api",
    "client": true
   },
@@ -455,17 +455,17 @@
    "client": true
   },
   {
-   "path": "mods/factorymarket-0.25.1.jar",
-   "url": "mods/factorymarket-0.25.1.jar",
-   "sha512": "6f97709f33dbab36f8937bc8d25cc00369c4ef991824802c5ca1ac3feb739e9681332dae1431e4b721a0d1d7f89d58987f1ae0f839014547d95553ce36db71f0",
-   "size": 1030727,
+   "path": "mods/factorymarket-0.25.2.jar",
+   "url": "mods/factorymarket-0.25.2.jar",
+   "sha512": "62f76198adcec5401dc5ddf520f51cbaf9369686b1b5628effeb62ef022361344b705578a696bbfeca275865cf3b1027a169d514c4237a51c2f18a8531694c55",
+   "size": 1031817,
    "id": "factorymarket"
   },
   {
    "path": "mods/minthub-0.4.0.jar",
    "url": "mods/minthub-0.4.0.jar",
-   "sha512": "97576d98fd80798120d9c0656d7456642779b8138f8da8c04d07e21252b0dace954980a09e7e20f5cd8d61a07f1294c84c6d8ded3b5477b9fde2e544f92b18f9",
-   "size": 461348,
+   "sha512": "e664391d8ceb0b10f9dca68c590c03de85500903c8c97e718e37a8263a3f9e381754035a1d9d7438ad1554a81b870fb1a9cfdefb9e5808ac92b820ba411980a8",
+   "size": 462865,
    "id": "minthub"
   },
   {

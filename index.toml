@@ -186,8 +186,8 @@ hash = "ae9c00f4c126c6c6d9f0e977bcc3d296f3d109d6c09876175a813e27a1f34589"
 metafile = true
 
 [[files]]
-file = "mods/forgified-fabric-api-0-116-14-2-3-0-1-21-1.pw.toml"
-hash = "9184f4da41c68b34c0effb7b3860157bd90bc510a07316e62a14f62d5bdf439a"
+file = "mods/forgified-fabric-api-0-116-15-2-3-6-1-21-1.pw.toml"
+hash = "5b48a026e9f690ccd368bcea44b6628b52aca6555dce66d5651d10d33c227561"
 metafile = true
 
 [[files]]
@@ -311,12 +311,12 @@ hash = "827b48062404e39c969224a40d4e4ee46125224773d7987ded1d63ad81cbaff3"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.25.1.jar"
-hash = "943975eff242650c599305c2a9d7505a68973c9534664b17a20980711207a811"
+file = "mods/factorymarket-0.25.2.jar"
+hash = "7f15766747d2579e128ff72e4b607b1b570248880b515c1ae2dfc83031c62cfb"
 
 [[files]]
 file = "mods/minthub-0.4.0.jar"
-hash = "594b877ab76ca908ae516e3b1a5fbba672ad6697d968179b6ad3fa1f2b3d9584"
+hash = "d07837edeebf4b8a9411340aae63decac225bfcabddffab90bed9d38fa5076ed"
 
 [[files]]
 file = "config/computercraft-server.toml"
