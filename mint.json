@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.26.3",
+ "version": "0.26.4",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -462,10 +462,10 @@
    "id": "appleskin"
   },
   {
-   "path": "mods/factorymarket-0.26.3.jar",
-   "url": "mods/factorymarket-0.26.3.jar",
-   "sha512": "bfd1a27f0689338ecbfce6671ec489fe974d9e5e21e00be9dbdb97b4f08dfdb210308fe4bd262d7d7677c9e35b80303f182fdb87a69a712d6b7cc7f498aeb057",
-   "size": 1124355,
+   "path": "mods/factorymarket-0.26.4.jar",
+   "url": "mods/factorymarket-0.26.4.jar",
+   "sha512": "c8534b443ae62ee0bda22c206d9da5798f13fa315db90811fe5d9ed037b06eec7e3f92bafe9b330ae001e08f4d328da4a63a43c903be11011d473dc1dfb93216",
+   "size": 1146203,
    "id": "factorymarket"
   },
   {
