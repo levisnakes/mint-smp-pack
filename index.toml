@@ -226,8 +226,93 @@ hash = "a4663fd489827e24e4b7a1b6c481fcab74e4e36705aa40ffab0f606f79577937"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.24.1.jar"
-hash = "ef34802236d593cd151681350f35395fc67c361ebd803f77efb1a4703e6e452c"
+file = "mods/powergrid-mc1-21-1-0-6-2.pw.toml"
+hash = "c68990af7848bf1aae6f84b62a6c2be4d9e6f3c22ee34d16e27c42bc4aca0a73"
+metafile = true
+
+[[files]]
+file = "mods/architectury-13-0-12-neoforge.pw.toml"
+hash = "e18d0651d9641d0d685d184ff9d0bd5f3eb78c0799e647299d7ef4e84cbff216"
+metafile = true
+
+[[files]]
+file = "mods/dndesires-1-21-1-2-3a-beta.pw.toml"
+hash = "c697517f759c92793f0a4aae2d106b9979933a09801c78d1d62b29bb3d9cd15e"
+metafile = true
+
+[[files]]
+file = "mods/createdieselgenerators-1-21-1-1-3-16.pw.toml"
+hash = "3f7c937256f2f27577538cf1bf11a054daffa6955abeeeedb00ecabafcd15403"
+metafile = true
+
+[[files]]
+file = "mods/create-oxidized-0-1-3.pw.toml"
+hash = "79c3cfdf6d0b784d3c25360b52a02851338e14c5ff1621d7b6958b5ac6b1c3a6"
+metafile = true
+
+[[files]]
+file = "mods/bits-n-bobs-2-3-5.pw.toml"
+hash = "79cbd4c12136497d8751fd42c9846d5f77623878af4dcf005f57f81399a5cd98"
+metafile = true
+
+[[files]]
+file = "mods/azimuth-1-4-10.pw.toml"
+hash = "92f95ac910a884828807cecc98527b8f73aa894438d02e97b8e24e45ed6c5623"
+metafile = true
+
+[[files]]
+file = "mods/struts-1-3-1.pw.toml"
+hash = "59a82362ece661f87c722b8be04a21dfe0b463961ceac1e080da26237a0383d6"
+metafile = true
+
+[[files]]
+file = "mods/createliquidfuel-3-0-0-1-21-1.pw.toml"
+hash = "d4a6ae1d393645632f25815bf623796f0f073b5301acb7000a1d96f0ea18247a"
+metafile = true
+
+[[files]]
+file = "mods/create-ultimate-factory-2-2-4-neoforge-1-21-1.pw.toml"
+hash = "160cd38810a1446e9e16032f501c4e17eee3af8fdb126eeb7039ccd26eb2212f"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedbackpacks-1-21-1-3-26-27-2292.pw.toml"
+hash = "452a8881680f17fef0244a9f622d4ab1c4df46deb9e150d632c01dc9ca05fcc9"
+metafile = true
+
+[[files]]
+file = "mods/sophisticatedcore-1-21-1-1-5-53-2551.pw.toml"
+hash = "6a47a2911dff9760ab433c3027af1c92435bf62b1b616a64c41d17c727d31d80"
+metafile = true
+
+[[files]]
+file = "mods/createthreadedtrains-neoforge-1-21-1-1-0-0.pw.toml"
+hash = "3cfcbb6a8f733421c4ca28b617be2f5e9e2d393fa2c35e163f55f326bdf44cff"
+metafile = true
+
+[[files]]
+file = "mods/create-simple-ore-doubling-1-6-0-neoforge-1-21-1.pw.toml"
+hash = "722656fcc82b4b4f7c3fb4155042f89e704d03d53ee2c4b9dbaeac69f6c3adda"
+metafile = true
+
+[[files]]
+file = "mods/molten-metals-1-0-1.pw.toml"
+hash = "37f8747c4540b93294334627413cc5efc499d2727dea6a7eb21ff00eb4b81e9e"
+metafile = true
+
+[[files]]
+file = "mods/railways-0-3-0-beta-2-neoforge-mc1-21-1.pw.toml"
+hash = "ea0549639ac9dd485c6420f34a41ad2835f5d6095f506a9d61daf791dc66a76c"
+metafile = true
+
+[[files]]
+file = "mods/createbetterfps-1-21-1-1-1-5.pw.toml"
+hash = "827b48062404e39c969224a40d4e4ee46125224773d7987ded1d63ad81cbaff3"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.25.0.jar"
+hash = "c516259ef5ac39614fe03f3cc75c466a8db3217047a9769bcd12b09ce9324b7c"
 
 [[files]]
 file = "mods/minthub-0.3.0.jar"
