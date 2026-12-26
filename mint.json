@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.25.2",
+ "version": "0.26.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -455,17 +455,17 @@
    "client": true
   },
   {
-   "path": "mods/factorymarket-0.25.2.jar",
-   "url": "mods/factorymarket-0.25.2.jar",
-   "sha512": "62f76198adcec5401dc5ddf520f51cbaf9369686b1b5628effeb62ef022361344b705578a696bbfeca275865cf3b1027a169d514c4237a51c2f18a8531694c55",
-   "size": 1031817,
+   "path": "mods/factorymarket-0.26.0.jar",
+   "url": "mods/factorymarket-0.26.0.jar",
+   "sha512": "f1d4b8666ae223ba8cc90812cc97c32c02552ffacaf670a82061d7d0ea05a454fbae39fbef6cabda6ce98183651e8d7fc3539b4c17b746ec56ca48434fdf6109",
+   "size": 1076142,
    "id": "factorymarket"
   },
   {
-   "path": "mods/minthub-0.4.0.jar",
-   "url": "mods/minthub-0.4.0.jar",
-   "sha512": "e664391d8ceb0b10f9dca68c590c03de85500903c8c97e718e37a8263a3f9e381754035a1d9d7438ad1554a81b870fb1a9cfdefb9e5808ac92b820ba411980a8",
-   "size": 462865,
+   "path": "mods/minthub-0.5.0.jar",
+   "url": "mods/minthub-0.5.0.jar",
+   "sha512": "2de103c95fd2973e541f32a0e119bed0496e93f0aade12a361ad31502b644b36114c588e6d06c159eaa8ee768f8f80522eb0dbd0c67a574922c712cd64ff72e1",
+   "size": 2714619,
    "id": "minthub"
   },
   {
