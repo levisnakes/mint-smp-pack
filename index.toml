@@ -461,8 +461,13 @@ hash = "4e3d3b23d2d3f4a91896ac55d1b7bac552c6bb07ad93c9db44f234f3d39b596c"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.28.5.jar"
-hash = "98f7d431b0e1ca6743a11fb79d743979b80127d8d42db843a1d82865a3f2f25f"
+file = "mods/animal-pen-neoforge-1-21-2-6-0.pw.toml"
+hash = "807a135fdae91375266a9301da0e1f817ab8f2a3a1717df8b1a251b08ffb071f"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.28.6.jar"
+hash = "0bc8d00197e70be753f13c1c42a26130ea10cea862f5ad515c17b2cdd014f868"
 
 [[files]]
 file = "mods/minthub-0.5.1.jar"

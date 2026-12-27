@@ -1,0 +1,8 @@
+name = "animal_pen-neoforge-1.21-2.6.0"
+filename = "animal_pen-neoforge-1.21-2.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/K5CAV4wi/versions/uO1rrRUX/animal_pen-neoforge-1.21-2.6.0.jar"
+hash-format = "sha512"
+hash = "7dcb654ecd0f469b67879ee0f250a592d4c3070affc4053184d13dbbf6af02828b06dfe03f82ea000a619db1c1135bfb5b5533de115da79dad9279c301920626"

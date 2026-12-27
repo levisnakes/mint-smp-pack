@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.28.5",
+ "version": "0.28.6",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -670,10 +670,17 @@
    "id": "lootr"
   },
   {
-   "path": "mods/factorymarket-0.28.5.jar",
-   "url": "mods/factorymarket-0.28.5.jar",
-   "sha512": "0fe9f07a2ec06b631ef67c12fad92edf177c1f6dd0377215c2e9b964a7bf4541ab24f849860dd265f5a5632b0799ce74285653084b0b6e0b71341ee1e0fcff0b",
-   "size": 14745300,
+   "path": "mods/animal_pen-neoforge-1.21-2.6.0.jar",
+   "url": "https://cdn.modrinth.com/data/K5CAV4wi/versions/uO1rrRUX/animal_pen-neoforge-1.21-2.6.0.jar",
+   "sha512": "7dcb654ecd0f469b67879ee0f250a592d4c3070affc4053184d13dbbf6af02828b06dfe03f82ea000a619db1c1135bfb5b5533de115da79dad9279c301920626",
+   "size": 799110,
+   "id": "animal_pen"
+  },
+  {
+   "path": "mods/factorymarket-0.28.6.jar",
+   "url": "mods/factorymarket-0.28.6.jar",
+   "sha512": "0a6183ab02f58cd5c3b47582b5f0a49f1779ea5dbda43538dc5a8d477b64aa513855cd3e8609944b0a0490b8c279c2ef3e5f5401f885e3c992f71aad342ffc0a",
+   "size": 14819568,
    "id": "factorymarket"
   },
   {
