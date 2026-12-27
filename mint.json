@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.28.4",
+ "version": "0.28.5",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -670,10 +670,10 @@
    "id": "lootr"
   },
   {
-   "path": "mods/factorymarket-0.28.4.jar",
-   "url": "mods/factorymarket-0.28.4.jar",
-   "sha512": "f806ddfe57af7849586a0636c7bdee3d97c1ddd0f4ba59f670ba48ffcb7b26425685c843d69484ce4e5ebc3e396f7b39054e7a266b6fac7da450ee1664c6fe94",
-   "size": 14745030,
+   "path": "mods/factorymarket-0.28.5.jar",
+   "url": "mods/factorymarket-0.28.5.jar",
+   "sha512": "0fe9f07a2ec06b631ef67c12fad92edf177c1f6dd0377215c2e9b964a7bf4541ab24f849860dd265f5a5632b0799ce74285653084b0b6e0b71341ee1e0fcff0b",
+   "size": 14745300,
    "id": "factorymarket"
   },
   {
