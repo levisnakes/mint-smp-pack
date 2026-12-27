@@ -16,7 +16,7 @@ button,select{font:inherit;color:inherit;cursor:pointer;border:0;background:none
 button:disabled{opacity:.4;cursor:default}
 header{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;padding:18px 22px;background:var(--deep)}
 header h1{font-size:28px;color:var(--mint)}
-.wide{max-width:1180px;margin:auto;padding:24px 22px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:36px;align-items:start}
+.wide{max-width:1400px;margin:auto;padding:24px 22px;display:grid;grid-template-columns:270px minmax(0,1fr) auto;gap:32px;align-items:start}
 #pick{display:none;width:100%;min-height:48px;background:var(--up);border-radius:8px;padding:8px 12px}
 #pick option{background:var(--deep)}
 nav h3{font-size:18px;color:var(--dim);margin:18px 0 6px}nav h3:first-child{margin-top:0}
@@ -38,7 +38,7 @@ li.got span{color:var(--mint);font-weight:800}
 li.sel{background:var(--gold);color:#17120a}li.sel span{color:inherit}
 li.now{outline:3px solid var(--mint)}
 .dock{position:fixed;inset:auto 0 0;background:var(--deep);border-top:3px solid var(--mint);padding:14px 22px 16px;z-index:5}
-.dock>div{max-width:1136px;margin:auto}
+.dock>div{max-width:1356px;margin:auto}
 #line{font-size:clamp(19px,2.4vw,26px);font-weight:800;line-height:1.25;margin:0 0 10px;min-height:1.25em}
 .acts{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .dock #rec{background:var(--red);color:#fff;min-width:130px}.dock #rec.on{background:#fff;color:#a51d0c}
@@ -46,15 +46,19 @@ li.now{outline:3px solid var(--mint)}
 #say{margin:8px 0 0;min-height:1.5em;color:var(--dim)}
 #send{margin-top:34px;background:var(--deep);border-radius:10px;padding:20px 22px}#send p{margin:6px 0 14px;max-width:62ch}
 #all{background:var(--mint);color:#06281b}
-@media(max-width:820px){.wide{grid-template-columns:minmax(0,1fr);gap:18px}#pick{display:block}nav #list{display:none}main h2{font-size:29px}li{grid-template-columns:minmax(0,1fr) auto;gap:0 10px}li p{grid-column:1/-1;grid-row:2}.dock{padding:12px 14px}.dock button{padding:8px 13px}body{padding-bottom:270px}}
+#film{position:sticky;top:20px;height:min(620px,calc(100vh - 250px));aspect-ratio:9/16;background:#000;border-radius:10px;overflow:hidden}
+#film video{width:100%;height:100%;display:block}
+@media(max-width:1080px){.wide{grid-template-columns:230px minmax(0,1fr) auto;gap:22px}#film{height:min(460px,calc(100vh - 250px))}}
+@media(max-width:820px){.wide{grid-template-columns:minmax(0,1fr);gap:18px}#film{order:-1;top:0;z-index:2;height:34vh;aspect-ratio:auto;margin:0 -22px;border-radius:0;justify-self:stretch}html{scroll-padding-top:38vh}#pick{display:block}nav #list{display:none}main h2{font-size:29px}li{grid-template-columns:minmax(0,1fr) auto;gap:0 10px}li p{grid-column:1/-1;grid-row:2}.dock{padding:12px 14px}.dock button{padding:8px 13px}body{padding-bottom:270px}}
 </style></head><body>
 <header><h1>Mint shorts</h1><span id="done"></span></header>
 <div class="wide">
 <nav aria-label="Videos"><select id="pick" aria-label="Video"></select><div id="list"></div></nav>
 <main><h2 id="title"></h2><div id="roles" role="group" aria-label="Your part"></div><p id="look"></p>
-<div class="tools"><button id="scene">Play the whole video's voices</button><button id="link">Copy link to this part</button></div>
+<div class="tools"><button id="scene">Play the whole video</button><button id="link">Copy link to this part</button></div>
 <ol id="lines"></ol>
 <section id="send"><h3>When you're done</h3><p>Save your recordings and post the file in the Mint SMP Discord. Until then they stay in this browser, so you can close the page and come back.</p><button id="all">Save all my recordings</button></section></main>
+<div id="film"><video id="vid" playsinline preload="auto" aria-label="The video"></video></div>
 </div>
 <div class="dock"><div><p id="line"></p><div class="acts"><button id="hear">Hear the example</button><button id="rec">Record</button><button id="play">Listen</button><button id="next">Next line</button><div class="meter" aria-label="Your microphone"><i id="lvl"></i></div></div><p id="say" role="status"></p></div></div>
 <script>
@@ -80,13 +84,27 @@ for(const [name,set] of groups){
 $('list').onclick=e=>{const b=e.target.closest('button');if(b)open(b.dataset.id)};
 $('pick').onchange=e=>open(e.target.value);
 $('roles').onclick=e=>{const b=e.target.closest('button');if(b)open(v.id,b.dataset.r)};
-$('lines').onclick=e=>{const l=e.target.closest('li.mine');if(l&&!busy){cur=+l.dataset.i;say('');draw()}};
+$('lines').onclick=e=>{const l=e.target.closest('li.mine');if(l&&!busy){cur=+l.dataset.i;say('');draw();still()}};
 function open(id,r){
   if(busy)return;
   v=V.find(x=>x.id==id)||groups[0][1][0];role=v.roles.some(x=>x[0]==r)?r:v.roles[0][0];
-  cur=mine().find(i=>!takes[key(i)])??mine()[0];history.replaceState(null,'',`#${v.id}/${role}`);say('');draw();
+  cur=mine().find(i=>!takes[key(i)])??mine()[0];history.replaceState(null,'',`#${v.id}/${role}`);say('');draw();still();
 }
+const vid=$('vid');let seen='';
+// Goes to this second of the video and starts it. false: no picture, the sound still works.
+async function film(at,volume){
+  try{
+    if(vid.readyState<1)await Promise.race([new Promise(ok=>vid.addEventListener('loadedmetadata',ok,{once:true})),wait(6000).then(()=>{throw Error('slow')})]);
+    const there=new Promise(ok=>vid.addEventListener('seeked',ok,{once:true}));vid.currentTime=at;await Promise.race([there,wait(4000)]);
+    vid.volume=volume;vid.muted=!volume;
+    try{await vid.play()}catch(e){vid.muted=true;await vid.play()}
+    return true;
+  }catch(e){return false}
+}
+function still(){vid.pause();if(vid.readyState)vid.currentTime=Math.min(59.9,v.lines[cur][2]+.4)}
+vid.onloadedmetadata=()=>{if(!busy)still()};
 function draw(){
+  if(seen!=v.id){seen=v.id;vid.src=`videos/${v.id}.mp4`}
   $('title').textContent=v.title;$('pick').value=v.id;
   $('roles').hidden=v.roles.length<2;
   $('roles').innerHTML='';for(const [r] of v.roles){const b=document.createElement('button'),all=v.lines.map((l,i)=>i).filter(i=>v.lines[i][0]==r);b.dataset.r=r;b.textContent=`${nice(r)} ${all.filter(i=>takes[key(i)]).length}/${all.length}`;b.setAttribute('aria-pressed',r==role);$('roles').append(b)}
@@ -98,10 +116,10 @@ function draw(){
   $('done').textContent=n==1?'1 line recorded here':n+' lines recorded here';
   $('line').textContent=v.lines[cur][1];
   $('rec').textContent=busy=='rec'?'Stop':has?'Record again':'Record';$('rec').classList.toggle('on',busy=='rec');
-  for(const [id,b,off,on] of [['hear','hear',false,'Hear the example'],['play','play',!has,'Listen'],['scene','scene',false,"Play the whole video's voices"]]){$(id).textContent=busy==b?'Stop':on;$(id).disabled=busy?busy!=b:off}
+  for(const [id,b,off,on] of [['hear','hear',false,'Hear the example'],['play','play',!has,'Listen'],['scene','scene',false,'Play the whole video']]){$(id).textContent=busy==b?'Stop':on;$(id).disabled=busy?busy!=b:off}
   $('rec').disabled=!!busy&&busy!='rec';$('next').disabled=!!busy;$('all').disabled=!!busy||!n;$('pick').disabled=!!busy;
 }
-function step(d){if(busy)return;const m=mine(),k=m.indexOf(cur)+d;if(k>=m.length){say(m.every(i=>takes[key(i)])?'That was your last line. Save your recordings at the bottom of the page.':'That was the last line of this part.');return}if(k<0)return;cur=m[k];say('');draw();$('lines').children[cur].scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
+function step(d){if(busy)return;const m=mine(),k=m.indexOf(cur)+d;if(k>=m.length){say(m.every(i=>takes[key(i)])?'That was your last line. Save your recordings at the bottom of the page.':'That was the last line of this part.');return}if(k<0)return;cur=m[k];say('');draw();still();$('lines').children[cur].scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}
 $('next').onclick=()=>step(1);
 
 async function mic(){
@@ -122,13 +140,14 @@ $('rec').onclick=async()=>{
     r.ondataavailable=e=>bits.push(e.data);
     await new Promise(ok=>{r.onstart=ok;r.start()});
     busy='rec';draw();say('Recording. Read the line, then press Stop.');
+    let on=true;const from=v.lines[cur][2],to=v.lines[cur][3];film(from,0).then(()=>(function look(){if(!on)return;if(vid.currentTime>=to)vid.pause();else requestAnimationFrame(look)})());
     await Promise.race([new Promise(ok=>stop=ok),wait(LIMIT*1000)]);
-    stop=null;busy='wait';draw();await wait(180);r.stop();await ended;
+    on=false;vid.pause();stop=null;busy='wait';draw();await wait(180);r.stop();await ended;
     const w=await toWav(new Blob(bits,{type:r.mimeType}));
     if(!w.loud)say('That take was silent, so it was not kept. Check that the right microphone is on.');
     else{const ok=await keep(k,w.blob);say(w.peak>.985?'Saved, but it was too loud and may crackle. Move back a little and try again.':ok?'Saved. Listen to it, record it again, or go to the next line.':'This browser could not keep it. Save your recordings before you close the page.')}
   }catch(e){say('Something went wrong with that take. Try once more.')}
-  stop=null;busy=null;draw();
+  stop=null;busy=null;draw();still();
 };
 async function toWav(blob){
   const buf=await ctx.decodeAudioData(await blob.arrayBuffer()),off=new OfflineAudioContext(1,Math.ceil(buf.duration*RATE),RATE),s=off.createBufferSource();
@@ -152,15 +171,22 @@ async function take(i){
   a=Math.max(0,a/b.sampleRate-.06);return [b,a,Math.min(b.duration,z/b.sampleRate+.12),Math.min(6,.8/p)];
 }
 function sound([b,from,to,vol],when){const s=ctx.createBufferSource(),g=ctx.createGain();s.buffer=b;g.gain.value=vol;s.connect(g).connect(ctx.destination);s.start(when,from,to-from);playing.push(s);return to-from}
-function end(){turn++;for(const s of playing)try{s.stop()}catch(e){}playing=[];busy=null;draw()}
+function end(){turn++;for(const s of playing)try{s.stop()}catch(e){}playing=[];busy=null;vid.pause();draw()}
 async function run(kind,list){
   if(busy==kind){end();return}
   if(busy)return;
   const me=++turn;ctx??=new AudioContext();busy='wait';draw();
   try{
-    await ctx.resume();const bits=[];for(const [i,own] of list)bits.push([i,await(own?take(i):example(i))]);
-    busy=kind;draw();let t=ctx.currentTime+.05;const at=bits.map(([i,b])=>{const a=t;t+=sound(b,t)+.22;return [a,i]});
-    (function show(){if(turn!=me)return;if(ctx.currentTime>t-.2){end();return}
+    await ctx.resume();for(let i=0;i<40&&ctx.currentTime<.15;i++)await wait(20); // a new sound clock stands still for a moment
+    const bits=[];for(const [i,own] of list)bits.push([i,await(own?take(i):example(i))]);
+    if(turn!=me)return;
+    const from=kind=='scene'?0:v.lines[cur][2],pic=await film(from,kind=='scene'?.75:.5);
+    if(turn!=me)return;
+    // Every line starts where it does in the video, or right after the one before it if that one runs long.
+    busy=kind;draw();const zero=ctx.currentTime+.04-(pic?vid.currentTime:from);let t=0;
+    const at=bits.map(([i,b])=>{const a=Math.max(zero+v.lines[i][2],t,ctx.currentTime);t=a+sound(b,a)+.05;return [a,i]});
+    const last=kind=='scene'?Math.max(t,zero+59.9):t+.15;
+    (function show(){if(turn!=me)return;if(ctx.currentTime>last){end();if(kind!='scene')still();return}
       if(kind=='scene'){const n=at.filter(x=>x[0]<=ctx.currentTime).at(-1);[...$('lines').children].forEach((l,k)=>{const on=!!n&&k==n[1];if(on&&!l.classList.contains('now'))l.scrollIntoView({block:'center'});l.classList.toggle('now',on)})}
       requestAnimationFrame(show)})();
   }catch(e){end();say('That did not load. Check your internet and try again.')}
