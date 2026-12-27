@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.28.6",
+ "version": "0.28.7",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -294,8 +294,7 @@
    "url": "https://cdn.modrinth.com/data/kwpTgbCk/versions/SsfWJEVF/diorama-0.15.1%2Bneoforge-1.21.1.jar",
    "sha512": "9bf379b525ba713366e6467e7205531a89843ef5b97e4e1bcc06c2180ba51f6dda2c80e660013b91c442fbc21eee29df893c0891a791da92639a4533e6f628cc",
    "size": 2055310,
-   "id": "diorama",
-   "client": true
+   "id": "diorama"
   },
   {
    "path": "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
@@ -677,10 +676,24 @@
    "id": "animal_pen"
   },
   {
-   "path": "mods/factorymarket-0.28.6.jar",
-   "url": "mods/factorymarket-0.28.6.jar",
-   "sha512": "0a6183ab02f58cd5c3b47582b5f0a49f1779ea5dbda43538dc5a8d477b64aa513855cd3e8609944b0a0490b8c279c2ef3e5f5401f885e3c992f71aad342ffc0a",
-   "size": 14819568,
+   "path": "mods/lod-server-support-neoforge-0.25.0+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/lKiXKLvv/versions/qLW43SHy/lod-server-support-neoforge-0.25.0%2B1.21.1.jar",
+   "sha512": "fa15b30aa7e9acedccc6e96bd43cfe3cb55d05c87b9dff5a223da231275a7bd55cfbdf5b3e8eb6071eb29808794cfca8dddb922c5fa15b6074c7f09d713da52f",
+   "size": 14760866,
+   "id": "lss"
+  },
+  {
+   "path": "mods/curios-neoforge-9.6.1+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/vvuO3ImH/versions/8lywiRts/curios-neoforge-9.6.1%2B1.21.1.jar",
+   "sha512": "da2b98fac6c9c01cddbc37e35392f9ba4ef430b580549297bfbff2f04632d31b63da66f5db281e28bc7828f7a0f31672c0a71008ac8f2f530fe43e78ae0c4bc0",
+   "size": 411934,
+   "id": "curios"
+  },
+  {
+   "path": "mods/factorymarket-0.28.7.jar",
+   "url": "mods/factorymarket-0.28.7.jar",
+   "sha512": "4a7963ca32f6c2b5e8bea15a6c9f9290485a3877021fef46e6f2cc14dfc08f24ca555bf6c48974d8870d9005e6d9cebeb3164f01ce4f7850ba828299cfee28a5",
+   "size": 14822372,
    "id": "factorymarket"
   },
   {

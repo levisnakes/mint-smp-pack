@@ -197,7 +197,7 @@ metafile = true
 
 [[files]]
 file = "mods/diorama-0-15-1-neoforge-1-21-1.pw.toml"
-hash = "e3313ad73aabd62ded1bf074285f0bcd32d5d46f3518183fdcd4ff961198d0b5"
+hash = "df7be614c5ed562edc52b1a71188b2da1ae1cadc67a9a3f5851add1628038ead"
 metafile = true
 
 [[files]]
@@ -466,8 +466,18 @@ hash = "807a135fdae91375266a9301da0e1f817ab8f2a3a1717df8b1a251b08ffb071f"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.28.6.jar"
-hash = "0bc8d00197e70be753f13c1c42a26130ea10cea862f5ad515c17b2cdd014f868"
+file = "mods/lod-server-support-neoforge-0-25-0-1-21-1.pw.toml"
+hash = "44c20e97ea9a2e812c35b078347afab1d4b6591079233cb88db1ae09ff2512e4"
+metafile = true
+
+[[files]]
+file = "mods/curios-neoforge-9-6-1-1-21-1.pw.toml"
+hash = "3140c3b0c69fa411a120aae7fea6c13ed3fbd4fd6ca94609bd06bb0445403425"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.28.7.jar"
+hash = "c26ffe89b74dc947c6d6e4f5c0366fc8cedae49a991ae5bbb5802a8051427d6c"
 
 [[files]]
 file = "mods/minthub-0.5.1.jar"
