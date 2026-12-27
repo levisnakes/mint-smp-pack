@@ -201,11 +201,6 @@ hash = "e3313ad73aabd62ded1bf074285f0bcd32d5d46f3518183fdcd4ff961198d0b5"
 metafile = true
 
 [[files]]
-file = "mods/jade-1-21-1-neoforge-15-10-6.pw.toml"
-hash = "214b0e89343a59dd0eff61e98f279148bebed5b8f8fe58e6b48fa0483bab2f41"
-metafile = true
-
-[[files]]
 file = "mods/nochatreports-neoforge-1-21-1-v2-9-1.pw.toml"
 hash = "8e53ef8a75ea1ecfa7928d525988f12304fa11716ae022f54c0eb97459697bd4"
 metafile = true
@@ -346,8 +341,83 @@ hash = "f1e2c324337ea501898d3566531670c57086be62399b1a4c11cda8bea28adcaf"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.27.0.jar"
-hash = "e8c4ac6eb98c92c9aa86452550cae0c219d723b358092cb0d2161bb168a4e536"
+file = "mods/jadeaddons-1-21-1-neoforge-6-1-2.pw.toml"
+hash = "6b8a405bd115618082c528988cf81f350532118b24cc0f1717ede35c59d00242"
+metafile = true
+
+[[files]]
+file = "mods/jade-1-21-1-neoforge-15-10-6.pw.toml"
+hash = "96c31a720bb2ea5c2b9b090e69b23a52d8954d7ea6c41c5211325bd8495096b8"
+metafile = true
+
+[[files]]
+file = "mods/sablejade-1-3-0.pw.toml"
+hash = "d529800b534d641024a89d4ffe084822ca9ff9eaf639d0fce6ffd962faa4b368"
+metafile = true
+
+[[files]]
+file = "mods/enchdesc-neoforge-1-21-1-21-1-11.pw.toml"
+hash = "adfa26d5621acf8e1a5712ba06762944d7aba0f4f50a05bbe1913c53eb41a0d6"
+metafile = true
+
+[[files]]
+file = "mods/prickle-neoforge-1-21-1-21-1-11.pw.toml"
+hash = "817a7d2a657e35a8076a394e75d71c846ae279063abd9ba107daaa687e955751"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-neoforge-1-21-1-21-1-81.pw.toml"
+hash = "7988347832eada639b6485d48a81f6fa9c1c9479d4a93c6a6732c5b502827b99"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip-neoforge-5-1-9-1-21-1.pw.toml"
+hash = "73fe9fb8f2d09153126baf7425707bfc51acfbb8b674027d991c59926fdba0b8"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads-0-15-7-neoforge-1-21.pw.toml"
+hash = "32c24d72692448798187d5350c45b42c20e89d2acafcea66cdc80c32c0f3e16a"
+metafile = true
+
+[[files]]
+file = "mods/justenoughresources-neoforge-1-21-1-1-6-0-57.pw.toml"
+hash = "c844debe8c1d41df1a2667ae5e5bba7a87f2126a79c78a67ace3ecc12e28b9c6"
+metafile = true
+
+[[files]]
+file = "mods/jeed-1-21-2-3-6-neoforge.pw.toml"
+hash = "14298cd1c9df4e9bff09770c15973cdc02115760318423c630a8babb3999af39"
+metafile = true
+
+[[files]]
+file = "mods/createjeicompat-1-0-3.pw.toml"
+hash = "c14d8297404ceb64149991d1241a83461ea99ba2f7c3ed7d584db4fb978827f9"
+metafile = true
+
+[[files]]
+file = "mods/durabilitytooltip-1-3-0-neoforge-mc1-21.pw.toml"
+hash = "7ee0dcefa38b14bd422abba2e99b8b88eb0f544757f800d3a7af7fe7c6344b0e"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642configlib-1-1-8-neoforge-mc1-21.pw.toml"
+hash = "7dee88e529b409bb220e7c5682d08ae9296184f74dcd8980def8cec758fc25a8"
+metafile = true
+
+[[files]]
+file = "mods/electroenergetics-1-21-1-1-1-5.pw.toml"
+hash = "e1cad9db6479ba1497dc294b44a9f0adf734977a5535683b1cb83aa3775b7a30"
+metafile = true
+
+[[files]]
+file = "mods/voicechat-neoforge-1-21-1-2-6-22.pw.toml"
+hash = "347ea244f760eb7b81bb6c11f0625e494f15c87027e08e1185dec41dec2882fc"
+metafile = true
+
+[[files]]
+file = "mods/factorymarket-0.28.0.jar"
+hash = "40717c38b7777b0b148d04eb0e7d5f6975b0e72e97b8b6a14a55bf02d45963f6"
 
 [[files]]
 file = "mods/minthub-0.5.0.jar"

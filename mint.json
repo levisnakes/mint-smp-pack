@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.27.0",
+ "version": "0.28.0",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -298,14 +298,6 @@
    "client": true
   },
   {
-   "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
-   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
-   "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
-   "size": 726853,
-   "id": "jade",
-   "client": true
-  },
-  {
    "path": "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
    "url": "https://cdn.modrinth.com/data/qQyHxfxd/versions/ZV8eL55E/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar",
    "sha512": "292a3623b5addb17e9f15681a4f2534562e9882ef809e504f49da4778fafc12e21a71995b5d05554d435201f401ace1e86af50e6e26f6ce9d203a5896a1ece21",
@@ -504,10 +496,122 @@
    "id": ""
   },
   {
-   "path": "mods/factorymarket-0.27.0.jar",
-   "url": "mods/factorymarket-0.27.0.jar",
-   "sha512": "bd7ac090e3e93e9855f3979e49df714bb09406840452318f144f0ce4060ee20575252766c5ac26cd30edfe1536195d71d952b7969c3c4bcab24dd01ec4570c24",
-   "size": 1237789,
+   "path": "mods/JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+   "url": "https://cdn.modrinth.com/data/xuDOzCLy/versions/O3F6Dkle/JadeAddons-1.21.1-NeoForge-6.1.2.jar",
+   "sha512": "7fc0f413a73e11af6463cc246d9390e0cbe14ff46d0778d9893be59bb1dbbf300a745cc50731412ab4a940f7fe06e5433fa61a423a38ff64b6c6742c5ee62c7b",
+   "size": 82315,
+   "id": "jadeaddons"
+  },
+  {
+   "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
+   "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+   "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
+   "size": 726853,
+   "id": "jade"
+  },
+  {
+   "path": "mods/sablejade-1.3.0.jar",
+   "url": "https://cdn.modrinth.com/data/jCrJ4iGH/versions/cxUohR7A/sablejade-1.3.0.jar",
+   "sha512": "20a0b808b5e1ea0e7251bd9ac5161bd96cf504b054f27f85343980956980210be6b364e8d6cbadbde9a6588550afd24e66ee5f17480839998772dc9de719ad64",
+   "size": 301532,
+   "id": "sablejade",
+   "client": true
+  },
+  {
+   "path": "mods/enchdesc-neoforge-1.21.1-21.1.11.jar",
+   "url": "https://cdn.modrinth.com/data/UVtY3ZAC/versions/IktklYWh/enchdesc-neoforge-1.21.1-21.1.11.jar",
+   "sha512": "b12eb7f5fe460b865d54c23aee04bb72ea47fd9681d29cf46d96ad672cbe8e5bb5cbce5b87baafc69146aee468c567cf6eeedc42fec08169fb4395c39ef92252",
+   "size": 82648,
+   "id": "enchdesc"
+  },
+  {
+   "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
+   "url": "https://cdn.modrinth.com/data/aaRl8GiW/versions/EE1FHDyD/prickle-neoforge-1.21.1-21.1.11.jar",
+   "sha512": "154d42795ccf1f3e07714775cdb82fd5db17574319286ced13d86b0456b64e4cf5bb89ffbcbfcefce67b73ed0b83e4e2944e493d79d9a385ff9de23006ee7bf5",
+   "size": 84812,
+   "id": "prickle"
+  },
+  {
+   "path": "mods/bookshelf-neoforge-1.21.1-21.1.81.jar",
+   "url": "https://cdn.modrinth.com/data/uy4Cnpcm/versions/1sdJl7J1/bookshelf-neoforge-1.21.1-21.1.81.jar",
+   "sha512": "78d4577a8e8fbb241216968475dd73f5b9e5efeb7da802b18a4e6c290e49af6cb4a5676e9855d0d8ff3613f967812e4bd363bbb9196c17c954d19454f84b2214",
+   "size": 328813,
+   "id": "bookshelf"
+  },
+  {
+   "path": "mods/shulkerboxtooltip-neoforge-5.1.9+1.21.1.jar",
+   "url": "https://cdn.modrinth.com/data/2M01OLQq/versions/IuqNIoAi/shulkerboxtooltip-neoforge-5.1.9%2B1.21.1.jar",
+   "sha512": "805e4566c63d240d9ec01fa0b785e1b6d5be323db9476a041b96cb026e19496f00d5a14d3a94ce999884e44bc5cd7e725ece6f13f7d5952acc274ffb1fc183ab",
+   "size": 381204,
+   "id": "shulkerboxtooltip"
+  },
+  {
+   "path": "mods/chat_heads-0.15.7-neoforge-1.21.jar",
+   "url": "https://cdn.modrinth.com/data/Wb5oqrBJ/versions/ZPylso9i/chat_heads-0.15.7-neoforge-1.21.jar",
+   "sha512": "97ec4a08ffe54917591e7e05ba5ed9359e591719e4f3246745de36923a8080e68332aff28be437997c40a215b7aebc3537df892c99db4de6a5348ac7b4995144",
+   "size": 91948,
+   "id": "chat_heads",
+   "client": true
+  },
+  {
+   "path": "mods/JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
+   "url": "https://cdn.modrinth.com/data/uEfK2CXF/versions/A2G7NFcD/JustEnoughResources-NeoForge-1.21.1-1.6.0.57.jar",
+   "sha512": "2625d3ba42c0ab7ee52443c35cfc4cf256dc089e4fa8bfde5cdbb3f72621abf081d3718d9fda68d375921f618b719fddaa25a01ebf3229e19543d491094f8e5e",
+   "size": 292338,
+   "id": "jeresources",
+   "client": true
+  },
+  {
+   "path": "mods/jeed-1.21-2.3.6-neoforge.jar",
+   "url": "https://cdn.modrinth.com/data/EO27GKs1/versions/v3C29Jz9/jeed-1.21-2.3.6-neoforge.jar",
+   "sha512": "1383d19086877abc5a7dc1d309f0f2d0a6ada8cfdaf4f8b64a5079c8a95fe690cf731ee04ff2c278a58b3b2ff844d04ee647849fc3fe14eb4444cd9d0c84358a",
+   "size": 166848,
+   "id": "jeed",
+   "client": true
+  },
+  {
+   "path": "mods/createjeicompat-1.0.3.jar",
+   "url": "https://cdn.modrinth.com/data/1fkSpqmV/versions/H8zVoq1O/createjeicompat-1.0.3.jar",
+   "sha512": "04bac5a6f0c97776b400a0d636ff2e514706d0fdbffac48d1670588430298b138419951d3e359eed1d49a5c92b51e2b03875595ae1891e8f706fc4f60da7480b",
+   "size": 34183,
+   "id": "createjeicompat",
+   "client": true
+  },
+  {
+   "path": "mods/durabilitytooltip-1.3.0-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/smUP7V3r/versions/fBnQnv23/durabilitytooltip-1.3.0-neoforge-mc1.21.jar",
+   "sha512": "62d222a2c01806d40c640b65aea46944567e9857c1cab76c84f0d4cf6340f850ab573bdf493ebcf602026e44b68c4ddc0e27fa1e5ee93db790af5423cec52927",
+   "size": 21318,
+   "id": "durabilitytooltip",
+   "client": true
+  },
+  {
+   "path": "mods/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+   "url": "https://cdn.modrinth.com/data/LN9BxssP/versions/qKL9jM75/supermartijn642configlib-1.1.8-neoforge-mc1.21.jar",
+   "sha512": "768d8ca178c5e653986f5131b7aeb7fa57ce7d32c16ed399ced01b273565a2b640130c55c7092747efeff40dbb0348876b18b415f59b0d16dd2c7f32f1798ce2",
+   "size": 207514,
+   "id": "supermartijn642configlib",
+   "client": true
+  },
+  {
+   "path": "mods/electroenergetics-1.21.1-1.1.5.jar",
+   "url": "https://cdn.modrinth.com/data/qYJdIoAx/versions/BY2BpwBL/electroenergetics-1.21.1-1.1.5.jar",
+   "sha512": "26fe4cf86226d1a1c7bfc29c99da4ed98febd2289c40661c2d771ecbbcaf49e08d21c0075fc8d60e9f398cf4e948f3e00f4caa2052e4a29eda408497d59590dd",
+   "size": 4774771,
+   "id": "electroenergetics"
+  },
+  {
+   "path": "mods/voicechat-neoforge-1.21.1-2.6.22.jar",
+   "url": "https://cdn.modrinth.com/data/9eGKb6K1/versions/2s7zUspF/voicechat-neoforge-1.21.1-2.6.22.jar",
+   "sha512": "309e3b18e299b2bccf9128dbb05c2603a9860f7cd68858d23f8fdb8265ea85ec7fb1655c95b87c0a9522ae1fd6380b26e4a4c31207f9c7af80870fcc6207abad",
+   "size": 4918442,
+   "id": "voicechat"
+  },
+  {
+   "path": "mods/factorymarket-0.28.0.jar",
+   "url": "mods/factorymarket-0.28.0.jar",
+   "sha512": "9f4efab96762eb39a9062fcdf7b8c958ded314e2e97f67d9e4f399e07e8bd8b3b1c97e2e4a91797746b34847a08e985c2c20c538a8736cff0b97c8f282b8818c",
+   "size": 1259784,
    "id": "factorymarket"
   },
   {
