@@ -48,6 +48,7 @@ li small{font-size:14px;line-height:1.35;padding-top:4px}li p{margin:0;font-size
 .acts{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 8px}
 .acts button{min-height:50px;padding:10px 17px;border-radius:8px;background:var(--deep);font-weight:800}
 #rec{background:#e5432f;color:#fff}#rec.on{background:#fff;color:#a51d0c}
+.ears{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}.ears input{width:22px;height:22px;flex:none;accent-color:var(--gold)}
 #say{min-height:28px;margin:0;font-weight:700}
 footer{padding-bottom:40px;margin-top:22px}
 footer>div{background:var(--deep);border-radius:10px;padding:18px 20px;display:flex;gap:18px;justify-content:space-between;align-items:center;flex-wrap:wrap}
@@ -63,7 +64,8 @@ footer p{margin:0;max-width:62ch}
 <div class="left"><section class="tv"><div class="glass"><div><img id="badge" alt=""><div id="shown" class="px"></div></div><div id="count" class="px"></div></div>
 <div class="under"><span class="px">MINT TV</span><div class="bar"><b id="prog"></b></div><span id="clock">0:00</span></div>
 <div class="under meter"><span>Your mic</span><div class="bar"><b id="lvl"></b></div></div></section>
-<div class="acts"><button id="rec">Record</button><button id="play">Listen</button><button id="save">Save file</button><button id="next">Next company</button></div>
+<div class="acts"><button id="rec">Record</button><button id="play">Listen</button><button id="tune">Play the song</button><button id="save">Save file</button><button id="next">Next company</button></div>
+<label class="ears"><input type="checkbox" id="ears"> Play the song while I record (only with headphones on)</label>
 <p id="say" role="status"></p></div>
 <section><h2 id="name"></h2><p class="style" id="style"></p>
 <div class="who" role="group" aria-label="Voice"><button id="w0">Announcer</button><button id="w1">Customer</button></div>
@@ -101,7 +103,8 @@ function draw(){
   const has=!!takes[key()];
   $('rec').textContent=busy=='rec'?'Stop':has?'Record again':'Record';$('rec').classList.toggle('on',busy=='rec');
   $('play').textContent=busy=='play'?'Stop':'Listen';
-  $('rec').disabled=busy=='play'||busy=='wait';$('play').disabled=!has||busy=='rec'||busy=='wait';$('save').disabled=!has||!!busy;$('next').disabled=!!busy;$('all').disabled=!n||!!busy;
+  $('tune').textContent=busy=='tune'?'Stop':'Play the song';
+  $('rec').disabled=!!busy&&busy!='rec';$('play').disabled=!has||!!busy&&busy!='play';$('tune').disabled=!!busy&&busy!='tune';$('ears').disabled=!!busy;$('save').disabled=!has||!!busy;$('next').disabled=!!busy;$('all').disabled=!n||!!busy;
   if(!busy)at(-1);
 }
 /** Shows the ad at this second. */
@@ -121,20 +124,35 @@ async function mic(){
   if(!navigator.mediaDevices?.getUserMedia)throw Error('none');
   if(!stream||stream.getTracks().some(t=>t.readyState!='live')){
     stream=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:false,noiseSuppression:true,autoGainControl:false,channelCount:1}});
-    ctx??=new AudioContext();
     meter=ctx.createAnalyser();ctx.createMediaStreamSource(stream).connect(meter);
     const buf=new Float32Array(meter.fftSize);
     const m=meter;(function tick(){if(m!=meter)return;m.getFloatTimeDomainData(buf);let p=0;for(const v of buf)p=Math.max(p,Math.abs(v));$('lvl').style.width=Math.min(100,p*110)+'%';requestAnimationFrame(tick)})();
   }
   await ctx.resume();
 }
+// Songs and takes are played from one clock, so they stay together.
+const songs={};
+let playing=[];
+async function song(){
+  const id=ADS[ad].id;
+  if(!songs[id]){const f=await fetch(`music/${id}.mp3`);if(!f.ok)throw Error('song');songs[id]=await ctx.decodeAudioData(await f.arrayBuffer())}
+  return songs[id];
+}
+function sound(buf,when,offset,volume){
+  const s=ctx.createBufferSource(),g=ctx.createGain();
+  s.buffer=buf;g.gain.value=volume;s.connect(g).connect(ctx.destination);s.start(when,offset);playing.push([s,g]);
+}
+function hush(){for(const [s,g] of playing){g.gain.setTargetAtTime(0,ctx.currentTime,.04);s.stop(ctx.currentTime+.25)}playing=[]}
 let stop=null;
 $('rec').onclick=async()=>{
   if(busy=='rec'){stop?.();return}
   if(busy)return;
   busy='wait';draw();say('');
+  ctx??=new AudioContext();
   try{await mic()}catch(e){busy=null;draw();say(e.name=='NotAllowedError'?'The browser blocked the microphone. Click the icon next to the address to allow it, then try again.':'No microphone found. Plug one in and try again.');return}
   const [from,to]=RANGE[who];
+  let music=null;
+  if($('ears').checked)try{music=await song()}catch(e){say('The song did not load, so this one is without music.')}
   $('count').style.display='grid';
   for(const n of [3,2,1]){$('count').textContent=n;at(from);await wait(700)}
   $('count').style.display='none';
@@ -142,10 +160,10 @@ $('rec').onclick=async()=>{
   r.ondataavailable=e=>bits.push(e.data);
   const ended=new Promise(ok=>r.onstop=ok);
   let began=0,cut=false;
-  r.onstart=()=>began=performance.now();
+  r.onstart=()=>{began=performance.now();if(music)sound(music,ctx.currentTime,from,.5)};
   r.start();busy='rec';draw();say(who?'Go! Say the customer line.':'Go! Read each line when it lights up.');
   await new Promise(ok=>{stop=()=>{cut=true;ok()};(function run(){if(cut)return;const t=began?from+(performance.now()-began)/1000:from;at(t);if(t>=to+.3)ok();else requestAnimationFrame(run)})()});
-  stop=null;r.stop();await ended;
+  stop=null;hush();r.stop();await ended;
   busy='wait';draw();
   try{
     const wav=await toWav(new Blob(bits,{type:r.mimeType}));
@@ -165,18 +183,29 @@ async function toWav(blob){
   let p=0;for(let i=0;i<d.length;i++){const x=Math.max(-1,Math.min(1,d[i]));p=Math.max(p,Math.abs(x));v.setInt16(44+i*2,x*32767,true)}
   return {blob:new Blob([v],{type:'audio/wav'}),loud:p>.004};
 }
-let audio=null;
-$('play').onclick=()=>{
-  if(busy=='play'){audio.pause();end();return}
+let turn=0;
+async function listen(kind,load){
+  if(busy==kind){end();return}
   if(busy)return;
-  const url=URL.createObjectURL(takes[key()]);
-  audio=new Audio(url);busy='play';draw();
-  const me=audio;
-  function end2(){if(audio==me)end()}
-  audio.onended=end2;audio.onerror=end2;audio.play().catch(end2);
-  (function run(){if(busy!='play'||audio!=me)return;at(RANGE[who][0]+me.currentTime);requestAnimationFrame(run)})();
-};
-function end(){if(audio)URL.revokeObjectURL(audio.src);audio=null;busy=null;draw()}
+  busy='wait';const me=++turn;ctx??=new AudioContext();draw();
+  try{
+    await ctx.resume();
+    const [from,to]=await load(),began=ctx.currentTime;
+    busy=kind;draw();
+    (function run(){if(turn!=me)return;const t=from+ctx.currentTime-began;if(t>=to)end();else{at(t);requestAnimationFrame(run)}})();
+  }catch(e){end();say('That did not load. Check your internet and try again.')}
+}
+function end(){turn++;hush();busy=null;draw()}
+$('tune').onclick=()=>listen('tune',async()=>{const s=await song();sound(s,ctx.currentTime,0,1);return [0,s.duration]});
+$('play').onclick=()=>listen('play',async()=>{
+  const v=await ctx.decodeAudioData(await takes[key()].arrayBuffer()),from=RANGE[who][0];
+  // Quiet takes are turned up, so the song does not bury them.
+  let peak=.05;for(const x of v.getChannelData(0))peak=Math.max(peak,Math.abs(x));
+  let s=null;try{s=await song()}catch(e){say('The song did not load, so this is only your voice.')}
+  const now=ctx.currentTime+.05;
+  sound(v,now,0,Math.min(5,.8/peak));if(s)sound(s,now,from,.35);
+  return [from,from+v.duration];
+});
 function give(blob,name){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),30000)}
 $('save').onclick=()=>{give(takes[key()],key()+'.wav');say('Saved as '+key()+'.wav. Post it in the Mint SMP Discord.')};
 
