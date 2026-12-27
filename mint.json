@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.28.2",
+ "version": "0.28.3",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -608,10 +608,10 @@
    "id": "voicechat"
   },
   {
-   "path": "mods/factorymarket-0.28.2.jar",
-   "url": "mods/factorymarket-0.28.2.jar",
-   "sha512": "7d0978d1dd19cf54f45a37909523fb445f49d33bd5b3ba018bfead4dc6201fdc0bf54df22c564e015c53e93dedebe3cfc5efac78b2adf0b766116b12585f3e0f",
-   "size": 1273778,
+   "path": "mods/factorymarket-0.28.3.jar",
+   "url": "mods/factorymarket-0.28.3.jar",
+   "sha512": "b800f58d3313d3d7df7c285481c35a26d7fa75d3cae0479b542d0c608b4929359aa6560fc8e484c611a920855c2ad409fd4022913b29a468ac10165cd22a6c70",
+   "size": 14743408,
    "id": "factorymarket"
   },
   {
