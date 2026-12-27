@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.28.0",
+ "version": "0.28.1",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -608,17 +608,17 @@
    "id": "voicechat"
   },
   {
-   "path": "mods/factorymarket-0.28.0.jar",
-   "url": "mods/factorymarket-0.28.0.jar",
-   "sha512": "9f4efab96762eb39a9062fcdf7b8c958ded314e2e97f67d9e4f399e07e8bd8b3b1c97e2e4a91797746b34847a08e985c2c20c538a8736cff0b97c8f282b8818c",
-   "size": 1259784,
+   "path": "mods/factorymarket-0.28.1.jar",
+   "url": "mods/factorymarket-0.28.1.jar",
+   "sha512": "418423677c77e67484e79ea5d1b2e91a2ff2a8e75870024a6ad53aab7d7c3d9cdc10dc3d5c7ed997d0708518bee719fb1ad4ee1bab21f9ba21712e846d4a6edf",
+   "size": 1263534,
    "id": "factorymarket"
   },
   {
-   "path": "mods/minthub-0.5.0.jar",
-   "url": "mods/minthub-0.5.0.jar",
-   "sha512": "2de103c95fd2973e541f32a0e119bed0496e93f0aade12a361ad31502b644b36114c588e6d06c159eaa8ee768f8f80522eb0dbd0c67a574922c712cd64ff72e1",
-   "size": 2714619,
+   "path": "mods/minthub-0.5.1.jar",
+   "url": "mods/minthub-0.5.1.jar",
+   "sha512": "7f14ab0dff4082792c892c10a9cb92da240186f415d1eb743c09cb4a31308a974a51a3faad15b90ae078687c951d11b7d7e70dd280803d8f74ac822bdb8c3613",
+   "size": 2724798,
    "id": "minthub"
   },
   {
