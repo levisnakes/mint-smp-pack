@@ -476,8 +476,8 @@ hash = "3140c3b0c69fa411a120aae7fea6c13ed3fbd4fd6ca94609bd06bb0445403425"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.28.10.jar"
-hash = "5131cfe6c915849c23191b13ae1b6ea2e31e3add4b38594ba2a6b5f804a55308"
+file = "mods/factorymarket-0.28.11.jar"
+hash = "b61a7a95f6a0f72175d00d2901dcb8987a5ab86c4e5bb4755fb5b35551b18784"
 
 [[files]]
 file = "mods/minthub-0.5.1.jar"
