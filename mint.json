@@ -1,6 +1,6 @@
 {
  "format": 1,
- "version": "0.28.7",
+ "version": "0.28.8",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "files": [
@@ -690,10 +690,10 @@
    "id": "curios"
   },
   {
-   "path": "mods/factorymarket-0.28.7.jar",
-   "url": "mods/factorymarket-0.28.7.jar",
-   "sha512": "4a7963ca32f6c2b5e8bea15a6c9f9290485a3877021fef46e6f2cc14dfc08f24ca555bf6c48974d8870d9005e6d9cebeb3164f01ce4f7850ba828299cfee28a5",
-   "size": 14822372,
+   "path": "mods/factorymarket-0.28.8.jar",
+   "url": "mods/factorymarket-0.28.8.jar",
+   "sha512": "4b60d4cf8abcd76a6b297271be378d7062bc8a79a8f774f4a670adb9438a937c0688007a6f06ca220e999cc72d35baeb4e3da87acd7638cfd708654366c0a245",
+   "size": 14923503,
    "id": "factorymarket"
   },
   {
