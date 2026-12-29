@@ -476,12 +476,12 @@ hash = "3140c3b0c69fa411a120aae7fea6c13ed3fbd4fd6ca94609bd06bb0445403425"
 metafile = true
 
 [[files]]
-file = "mods/factorymarket-0.28.11.jar"
-hash = "b61a7a95f6a0f72175d00d2901dcb8987a5ab86c4e5bb4755fb5b35551b18784"
+file = "mods/factorymarket-0.28.12.jar"
+hash = "d89ee669d622d598f921613e0ba0fba6157b8dc07918be294284c3ffe4d85991"
 
 [[files]]
-file = "mods/minthub-0.5.1.jar"
-hash = "24a00b012b14650aff50600b91aa5757bab7212a6e81ca72c1c0a8ad07b5bd15"
+file = "mods/minthub-0.5.2.jar"
+hash = "e7c6498931f877f1241a512edde14ee73da572a58c10fb25f4812dc909bd85b7"
 
 [[files]]
 file = "config/computercraft-server.toml"
